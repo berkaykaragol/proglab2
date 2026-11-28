@@ -1,0 +1,16 @@
+# Gezegen Postacıları komutlar (tohum 410)
+ILERI 6
+SOL
+ILERI 11
+
+ILERI 3
+SOL
+ILERI 11
+SOL
+ILERI 2
+ILERI 11
+SOL   # açıklama
+ILERI 11
+SOL
+SAG
+ILERI 11

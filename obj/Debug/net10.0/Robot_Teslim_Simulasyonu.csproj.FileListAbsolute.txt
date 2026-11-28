@@ -1,0 +1,14 @@
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/bin/Debug/net10.0/Robot_Teslim_Simulasyonu
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/bin/Debug/net10.0/Robot_Teslim_Simulasyonu.deps.json
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/bin/Debug/net10.0/Robot_Teslim_Simulasyonu.runtimeconfig.json
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/bin/Debug/net10.0/Robot_Teslim_Simulasyonu.dll
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/bin/Debug/net10.0/Robot_Teslim_Simulasyonu.pdb
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.GeneratedMSBuildEditorConfig.editorconfig
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.AssemblyInfoInputs.cache
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.AssemblyInfo.cs
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.csproj.CoreCompileInputs.cache
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.dll
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/refint/Robot_Teslim_Simulasyonu.dll
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.pdb
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/Robot_Teslim_Simulasyonu.genruntimeconfig.cache
+/home/berkay/Projeler/Robot_Teslim_Simulasyonu/obj/Debug/net10.0/ref/Robot_Teslim_Simulasyonu.dll

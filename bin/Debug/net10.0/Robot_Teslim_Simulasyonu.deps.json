@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Robot_Teslim_Simulasyonu/1.0.0": {
+        "runtime": {
+          "Robot_Teslim_Simulasyonu.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Robot_Teslim_Simulasyonu/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

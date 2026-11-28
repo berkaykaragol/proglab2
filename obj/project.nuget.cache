@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SwktAN3AQiA=",
+  "success": true,
+  "projectFilePath": "/home/berkay/Projeler/Robot_Teslim_Simulasyonu/Robot_Teslim_Simulasyonu.csproj",
+  "expectedPackageFiles": [
+    "/home/berkay/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

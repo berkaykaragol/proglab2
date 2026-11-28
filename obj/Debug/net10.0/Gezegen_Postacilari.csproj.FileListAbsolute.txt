@@ -1,0 +1,14 @@
+/home/berkay/Projeler/Gezegen_Postacilari/bin/Debug/net10.0/Gezegen_Postacilari
+/home/berkay/Projeler/Gezegen_Postacilari/bin/Debug/net10.0/Gezegen_Postacilari.deps.json
+/home/berkay/Projeler/Gezegen_Postacilari/bin/Debug/net10.0/Gezegen_Postacilari.runtimeconfig.json
+/home/berkay/Projeler/Gezegen_Postacilari/bin/Debug/net10.0/Gezegen_Postacilari.dll
+/home/berkay/Projeler/Gezegen_Postacilari/bin/Debug/net10.0/Gezegen_Postacilari.pdb
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.GeneratedMSBuildEditorConfig.editorconfig
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.AssemblyInfoInputs.cache
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.AssemblyInfo.cs
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.csproj.CoreCompileInputs.cache
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.dll
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/refint/Gezegen_Postacilari.dll
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.pdb
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/Gezegen_Postacilari.genruntimeconfig.cache
+/home/berkay/Projeler/Gezegen_Postacilari/obj/Debug/net10.0/ref/Gezegen_Postacilari.dll
